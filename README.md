@@ -150,7 +150,7 @@ La version cloud repose sur Amazon EKS pour Kubernetes, RDS pour PostgreSQL, Doc
 
 ## Auteur
 
-Houssem Mbarki
+Najjar amin
 Formation DevOps / Cloud
 Année 2026
 
