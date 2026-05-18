@@ -14,12 +14,12 @@ spec:
     spec:
       containers:
         - name: etudiant-service
-          image: sen5e1/etudiant-service:1.1
+          image: sen5e1/etudiant-service:1.0
           ports:
             - containerPort: 8080
           env:
             - name: SPRING_DATASOURCE_URL
-              value: jdbc:postgresql://postgres:5432/etudiants_db
+              value: jdbc:postgresql://postgres:5432/etudiantsdb
             - name: SPRING_DATASOURCE_USERNAME
               value: postgres
             - name: SPRING_DATASOURCE_PASSWORD
